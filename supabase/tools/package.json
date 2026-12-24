@@ -1,0 +1,24 @@
+{
+  "name": "ecora-supabase-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PC-side tools for the Ecora Supabase project: database migrations and catalogue seeding",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "seed:catalog": "node seed-catalog.js",
+    "photos": "node generate-photos.js",
+    "deploy": "node deploy.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.117.2",
+    "dotenv": "^18.0.5",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "@imgly/background-removal-node": "^1.4.5"
+  }
+}

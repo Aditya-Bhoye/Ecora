@@ -1,0 +1,14 @@
+# Supabase CLI config, used only to deploy Edge Functions (see supabase/tools/deploy.js).
+project_id = "rkbhtyylxhflgasyctah"
+
+# Called by Cashfree (signed with the Cashfree secret), not by a signed-in user
+[functions.cashfree-webhook]
+verify_jwt = false
+
+# Called by pg_cron (authenticated with the x-cron-secret header)
+[functions.send-emails]
+verify_jwt = false
+
+# Opened from the unsubscribe link in offer emails (checked with a signed token), not by a signed-in user
+[functions.unsubscribe]
+verify_jwt = false
